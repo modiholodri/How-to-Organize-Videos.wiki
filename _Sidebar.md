@@ -1,7 +1,7 @@
 ##### :evergreen_tree: [MFM Website](http://modi777.github.io/Movie-File-Merger/)
 
 ##### :house: [HtOVoYDH Wiki](Home)
-- :house: [MFM Wiki(https://github.com/Modi777/Movie-File-Merger/wiki)
+- :house: [MFM Wiki](https://github.com/Modi777/Movie-File-Merger/wiki)
 - :house: [MFM UM Wiki](https://github.com/Modi777/movie-file-merger-user-manual/wiki)
 
 ##### :book: Available on GitBook
